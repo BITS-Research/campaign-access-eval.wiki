@@ -1,6 +1,8 @@
-It is worth doing an analysis for all that we have data on from https://docs.google.com/spreadsheets/d/1KoSQ5m9RFOq76bgTWgYrhHRbCSKr6KyAagIrO5wl2-8/edit#gid=80066343 
+It is worth doing an analysis for all that we have data from https://docs.google.com/spreadsheets/d/1KoSQ5m9RFOq76bgTWgYrhHRbCSKr6KyAagIrO5wl2-8/edit#gid=80066343 
 
-But we should focus our interventions for 2021 on major cities - 
+This list currently includes a number of primary candidates that still have their websites up. Let's just run an axe over these now and gather statistics on what violations occur by type.  
+
+For the upcoming general election we will focus our interventions (email and requests for help) the following cities: 
 - Seattle 
 - St Louis 
 - Pittsburgh 
