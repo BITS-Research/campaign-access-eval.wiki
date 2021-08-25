@@ -13,4 +13,4 @@ City councils
 - Dallas 
 - Seattle 
 
-All of these will be narrowed down to just 2 candidates by September, and all have a general election on November 3rd 
+All of these will be narrowed down to just 2 candidates by Octoober, and all have a general election on November 3rd 
